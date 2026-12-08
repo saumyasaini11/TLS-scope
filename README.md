@@ -1,5 +1,5 @@
 # HTTPS/TLS Certificate Inspector
-> **OS, Application and Cloud Security — Project-Based Learning (PBL)**
+> **OS, Application and Cloud Security — Project-Based Learning**
 
 > **Prepared by: Saumya Saini**
 
@@ -71,7 +71,6 @@ Rather than functioning as a commercial security scanner, this project focuses s
 - **Standard Library `datetime` & `ipaddress`** — Timestamps, expiration math, and IP range validation.
 - **`cryptography` (X.509)** — Parsing X.509 DER certificate structures and extensions (SANs).
 
-*Note: No database is used, as persistent storage is intentionally not required for this educational inspection project.*
 
 ---
 
@@ -322,42 +321,6 @@ To satisfy the academic requirement for independent validation, students can ver
 6. **Compare Subject & SANs**: Verify that the domain or wildcard covers the visited address and matches the Subject Alternative Names list.
 
 ---
-
-## 11. AI Usage & Academic Disclosure (Section 13)
-
-### AI Assistance
-Artificial Intelligence was used as an engineering assistant for:
-- Initial project scaffolding and modular file structure.
-- Python `socket` and `ssl` boilerplate implementation.
-- UI styling with Tailwind CSS and responsive layout design.
-- Formulation of concise descriptions for the educational diagrams.
-
-### Student Verification & Ownership
-- The application was set up, executed, and tested independently in the student's local development environment.
-- All live inspection outputs were cross-referenced and validated against real browser certificate viewers (Google Chrome & Mozilla Firefox).
-- Issuer names, serial numbers, cryptographic cipher suites, and timestamps were verified against real-world network traffic.
-- Multiple domains (`google.com`, `github.com`, `cloudflare.com`, `wikipedia.org`) were tested across valid and edge-case inputs.
-- All code logic was reviewed and understood by the student to explain during viva presentation.
-- *Notice: AI was not used to fabricate or mock certificate results; all data is retrieved via live network connections on port 443.*
-
----
-
-## 12. Limitations (Section 18)
-
-This software is strictly an **educational TLS inspection tool** for an OS, Application and Cloud Security PBL course:
-- **Inspects Only TLS/SSL Certificates**: Gathers and evaluates public connection parameters and X.509 certificate fields.
-- **Does Not Detect Malicious Content**: An authentic, valid HTTPS certificate does not guarantee that a website is free of phishing, malware, or fraudulent intent.
-- **Not a Vulnerability Scanner**: Does not scan for server-side flaws, missing HTTP security headers, outdated software libraries, or weak cipher deprecation.
-- **Not a Penetration Testing Tool**: Does not perform fuzzing, port scanning, or intrusion testing.
-- **Does Not Test Application Vulnerabilities**: Does not test for SQL Injection (SQLi), Cross-Site Scripting (XSS), or web application exploits.
-
----
-
-## 13. License & Academic Attribution
-
-Created for **OS, Application and Cloud Security Project-Based Learning (PBL)**.
-Available for academic demonstration, peer review, and viva evaluation.
-
 
 ## TLScope Security Scoring Methodology (Normalized)
 
